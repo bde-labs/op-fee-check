@@ -1,0 +1,62 @@
+{
+  "fork": "jovian",
+  "l1block": {
+    "basefee": "20000000000",
+    "blob_base_fee": "3",
+    "base_fee_scalar": "2000",
+    "blob_base_fee_scalar": "800000",
+    "operator_fee_scalar": "1000",
+    "operator_fee_constant": "500"
+  },
+  "gas_limit": "30000000",
+  "blob_gas_used": "89600",
+  "receipts": [
+    {
+      "id": "dep1",
+      "is_deposit": true,
+      "zero_bytes": "20",
+      "nonzero_bytes": "100",
+      "fastlz_size": "90",
+      "gas_limit": "100000",
+      "gas_used": "90000",
+      "stated_l1_fee": "0",
+      "stated_operator_fee": "0"
+    },
+    {
+      "id": "tx1",
+      "is_deposit": false,
+      "zero_bytes": "30",
+      "nonzero_bytes": "120",
+      "fastlz_size": "170",
+      "gas_limit": "30000",
+      "gas_used": "21000",
+      "stated_l1_fee": "64000000240",
+      "stated_operator_fee": "2100000500",
+      "stated_operator_refund": "900000000"
+    },
+    {
+      "id": "tx2",
+      "is_deposit": false,
+      "zero_bytes": "10",
+      "nonzero_bytes": "160",
+      "fastlz_size": "200",
+      "gas_limit": "60000",
+      "gas_used": "45000",
+      "stated_l1_fee": "79817216299",
+      "stated_operator_fee": "4500000500",
+      "stated_operator_refund": "1500000000"
+    }
+  ],
+  "oracle_calls": [
+    {
+      "fn": "getL1FeeUpperBound",
+      "unsigned_size": "200",
+      "stated": "125322816469"
+    },
+    {
+      "fn": "getL1GasUsed",
+      "flz_plus_68": "200",
+      "stated": "1995"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "op-fee-check"
+version = "0.1.0"
+description = "Check OP Stack receipt fee arithmetic against synthetic block data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ["optimism", "ethereum", "fees", "validation", "cli"]
+classifiers = ["Programming Language :: Python :: 3", "License :: OSI Approved :: MIT License", "Topic :: Software Development :: Quality Assurance"]
+dependencies = []
+
+[project.scripts]
+op-fee-check = "op_fee_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/op-fee-check"
+Repository = "https://github.com/bde-labs/op-fee-check"
+Issues = "https://github.com/bde-labs/op-fee-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["op_fee_check*"]
